@@ -13,3 +13,5 @@ Install: Community plugins → search "Finnish Spot Price". Manual: copy `main.j
 
 Part of a small set of free Finnish tools: https://github.com/wiks-sq
 MIT licensed.
+
+Telegram: [Pörssisähkö-botti](https://t.me/porssisahko_hinta_bot) — free Finnish spot price alerts (today/tomorrow, cheapest hours, your own price threshold).

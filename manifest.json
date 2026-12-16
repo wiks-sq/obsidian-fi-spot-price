@@ -1,0 +1,10 @@
+{
+  "id": "fi-spot-price",
+  "name": "Finnish Spot Price",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Show the current Finnish electricity spot price (pörssisähkö) in the status bar and insert cheapest hours into notes.",
+  "author": "wiks-sq",
+  "authorUrl": "https://github.com/wiks-sq",
+  "isDesktopOnly": false
+}
